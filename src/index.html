@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hola Mundo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #ef76a7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 20px;
+      padding: 50px 80px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      color: #6bcacc;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #afe065;
+      font-size: 1.2rem;
+    }
+
+    .barra {
+      height: 8px;
+      border-radius: 10px;
+      background: linear-gradient(to right, #ef76a7, #afe065, #f396c3, #6bcacc);
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>¡Hola Mundo!</h1>
+    <p>Servidor Nginx corriendo con Docker Compose</p>
+    <div class="barra"></div>
+  </div>
+</body>
+</html>
