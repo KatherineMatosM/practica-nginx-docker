@@ -23,13 +23,15 @@ nginx-docker-practice/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/TU-USUARIO/TU-REPO.git
-cd nginx-docker-practice
+git clone https://github.com/KatherineMatosM/practica-nginx-docker.git
+cd practica-nginx-docker
 ```
 
 ### 2. Levantar el servidor
 ```bash
 docker compose up -d
+
+![up](src/img/1.png)
 ```
 El flag `-d` significa **detached** (en segundo plano).
 
@@ -39,4 +41,5 @@ Abre tu navegador en: **http://localhost:8080**
 ### 4. Detener el servidor
 ```bash
 docker compose down
+![dowm](src/img/2.png)
 ```
