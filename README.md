@@ -30,9 +30,8 @@ cd practica-nginx-docker
 ### 2. Levantar el servidor
 ```bash
 docker compose up -d
-
-![up](src/img/1.png)
 ```
+![Imagen 1](src/img/1.png)
 El flag `-d` significa **detached** (en segundo plano).
 
 ### 3. Ver la página
@@ -41,5 +40,5 @@ Abre tu navegador en: **http://localhost:8080**
 ### 4. Detener el servidor
 ```bash
 docker compose down
-![dowm](src/img/2.png)
 ```
+![Imagen 2](src/img/2.png)
